@@ -1,0 +1,13 @@
+<html>
+<body>
+<!--StartFragment--><h2 data-pm-slice="1 1 []"><span>🔍 Key Functions</span></h2><h3><code><span>sim_vali()</span></code></h3><p><span>Validates routed output against observed discharge:</span></p><ul data-spread="false"><li><p><span>Reads USGS-style observed discharge files</span></p></li><li><p><span>Converts units (cfs ➝ cms)</span></p></li><li><p><span>Computes stats: NSE, R-squared, PBIAS, KGE, RMSE, etc.</span></p></li><li><p><span>Saves scatter and timeseries plots</span></p></li></ul><h3><code><span>get_FDC()</span></code></h3><p><span>Generates a Flow Duration Curve (FDC):</span></p><ul data-spread="false"><li><p><span>Aggregates all discharges from routed outputs</span></p></li><li><p><span>Computes flow percentiles (10%, 40%, 60%, 90%)</span></p></li><li><p><span>Outputs log-scaled FDC plots</span></p></li></ul><h3><code><span>hydrograph_plot()</span></code></h3><p><span>Plots peak discharge events:</span></p><ul data-spread="false"><li><p><span>Finds top N discharge peaks</span></p></li><li><p><span>Creates multi-scenario hydrograph plots per peak event</span></p></li><li><p><span>Performs cross-correlation (with </span><code><span>xcorr()</span></code><span>)</span></p></li></ul><h3><code><span>flow_compare()</span></code></h3><p><span>Compares flow between default and other scenarios:</span></p><ul data-spread="false"><li><p><span>Supports filtering by high, mid, low flow ranges</span></p></li><li><p><span>Time-based comparisons: daily, monthly, annual</span></p></li><li><p><span>Growing season filter (optional)</span></p></li></ul><div><hr></div><h2><span>📂 Output Directories</span></h2>
+Analysis Type | Folder Path
+-- | --
+Discharge Validation | ./discharge_validation/<route>/
+Flow Duration Curve | ./FDC/<route>/
+Hydrograph Events | ./hydrographs/<route>/
+Scenario Comparisons | ./discharge_compare/<route>/
+
+<div><hr></div><h2><span>🧠 Tips</span></h2><ul data-spread="false"><li><p><span>Use the </span><code><span>default_scenario</span></code><span> to anchor comparisons.</span></p></li><li><p><span>To enable hourly routing analysis, set </span><code><span>ts=&lt;hour&gt;</span></code><span> in the CLI.</span></p></li><li><p><span>Make sure observed </span><code><span>.txt</span></code><span> files match route filenames.</span></p></li></ul><div><hr></div><p><span>Return to </span><span><a disabled="true">Home</a></span></p><p></p><!--EndFragment-->
+</body>
+</html>
